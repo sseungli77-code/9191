@@ -1,0 +1,5 @@
+streamlit
+pandas
+numpy
+altair
+# No database driver needed for sqlite3 (stdlib)
